@@ -64,9 +64,9 @@ Apache SeaTunnel data integration platform. Added structured configuration valid
 
 **[agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java)**
 
-面向 Java 的 Agent 应用框架。改进状态生命周期与工具执行链路：修复状态版本缓存泄漏，支持禁用内置 Web 工具，补齐 HITL 拒绝事件；完善模型思考输出与异步超时测试，并修复网关并发订阅间的租约隔离。
+面向 Java 的 Agent 应用框架。改进状态生命周期与工具执行链路：修复状态版本缓存泄漏，支持禁用内置 Web 工具，补齐 HITL 拒绝事件；完善模型思考输出、网关并发隔离和消息渠道的可靠性。
 
-Java framework for agent applications. Improved state lifecycle, tool execution and model thinking output; added deterministic async timeout tests and isolated gateway turn leases per subscription.
+Java framework for agent applications. Improved state lifecycle, tool execution and model thinking output; added deterministic async timeout tests, isolated gateway turn leases per subscription and fixed GitLab reply delivery.
 
 > [#3074](https://github.com/agentscope-ai/agentscope-java/pull/3074) ✅ 清理 slot version 缓存 / Evict slot version cache entries
 > [#3075](https://github.com/agentscope-ai/agentscope-java/pull/3075) ✅ 支持禁用内置 Web 工具 / Allow disabling built-in web tools
@@ -75,6 +75,7 @@ Java framework for agent applications. Improved state lifecycle, tool execution 
 > [#3146](https://github.com/agentscope-ai/agentscope-java/pull/3146) ✅ 暴露 Ollama thinking 输出 / Surface Ollama thinking output as a ThinkingBlock
 > [#3529](https://github.com/agentscope-ai/agentscope-java/pull/3529) ✅ 确定性验证异步等待超时 / Make async wait timeout tests deterministic
 > [#3550](https://github.com/agentscope-ai/agentscope-java/pull/3550) ✅ 隔离网关订阅的执行租约 / Scope gateway turn leases to each subscription
+> [#4356](https://github.com/agentscope-ai/agentscope-java/pull/4356) ✅ 修复 GitLab 回复路径重复编码 / Encode GitLab reply project paths once
 
 ---
 
