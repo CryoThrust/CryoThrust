@@ -52,15 +52,19 @@ LangChain4j extension for Quarkus. Fixed the Anthropic client's default timeout 
 
 **[apache/seatunnel](https://github.com/apache/seatunnel)**
 
-Apache SeaTunnel 数据集成平台。增加结构化配置校验结果与 Mem0 平台 sink 连接器；为 AI CLI 增加实时队列压力与下游工作的关联诊断，帮助定位任务积压。
+Apache SeaTunnel 数据集成平台。增加结构化配置校验结果与 Mem0 平台 sink 连接器；完善 Mem0 响应校验、检查点线程清理及协调器测试；为 AI CLI 增加实时队列压力与下游工作的关联诊断，帮助定位任务积压。
 
-Apache SeaTunnel data integration platform. Added structured configuration validation results, a Mem0 Platform sink connector, and AI CLI diagnostics correlating realtime queue pressure with downstream work.
+Apache SeaTunnel data integration platform. Added structured configuration validation results, a Mem0 Platform sink connector, and AI CLI diagnostics correlating realtime queue pressure with downstream work. Improved Mem0 response validation, checkpoint executor cleanup and coordinator tests.
 
 > [#12233](https://github.com/apache/seatunnel/pull/12233) ✅ 新增 Mem0 Platform sink 连接器 / Add Mem0 Platform sink connector
 > [#12065](https://github.com/apache/seatunnel/pull/12065) ✅ 增加结构化配置校验结果 / Add reusable structured config validation results
 > [#12088](https://github.com/apache/seatunnel/pull/12088) ✅ 支持 Confluent-framed Avro payload / Support Confluent-framed Avro payloads
 > [#12052](https://github.com/apache/seatunnel/pull/12052) ✅ 传播待处理作业插入中断 / Propagate interrupted pending-job insertion
 > [#12992](https://github.com/apache/seatunnel/pull/12992) ✅ 关联实时队列压力与下游工作 / Correlate realtime queue pressure with downstream work
+> [#12149](https://github.com/apache/seatunnel/pull/12149) ✅ 终态清理后停止检查点调度线程 / Stop checkpoint scheduler after terminal cleanup
+> [#13295](https://github.com/apache/seatunnel/pull/13295) ✅ 校验 Mem0 接收响应 / Validate Mem0 acceptance responses
+> [#12051](https://github.com/apache/seatunnel/pull/12051) ✅ 恢复协调器测试覆盖 / Activate coordinator tests after scheduler cleanup
+> [#13292](https://github.com/apache/seatunnel/pull/13292) ✅ 完善 DynamicCompile 配置文档 / Rewrite DynamicCompile configuration guide
 
 **[agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java)**
 
