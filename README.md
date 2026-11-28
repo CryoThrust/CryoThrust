@@ -68,6 +68,7 @@ Apache SeaTunnel data integration platform. Added structured configuration valid
 > [#13295](https://github.com/apache/seatunnel/pull/13295) ✅ 校验 Mem0 接收响应 / Validate Mem0 acceptance responses
 > [#12051](https://github.com/apache/seatunnel/pull/12051) ✅ 恢复协调器测试覆盖 / Activate coordinator tests after scheduler cleanup
 > [#13292](https://github.com/apache/seatunnel/pull/13292) ✅ 完善 DynamicCompile 配置文档 / Rewrite DynamicCompile configuration guide
+> [#13291](https://github.com/apache/seatunnel/pull/13291) ✅ 复用建表模板解析器 / Share the create-table template parser
 
 **[agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java)**
 
