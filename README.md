@@ -69,6 +69,7 @@ Apache SeaTunnel data integration platform. Added structured configuration valid
 > [#12051](https://github.com/apache/seatunnel/pull/12051) ✅ 恢复协调器测试覆盖 / Activate coordinator tests after scheduler cleanup
 > [#13292](https://github.com/apache/seatunnel/pull/13292) ✅ 完善 DynamicCompile 配置文档 / Rewrite DynamicCompile configuration guide
 > [#13291](https://github.com/apache/seatunnel/pull/13291) ✅ 复用建表模板解析器 / Share the create-table template parser
+> [#13264](https://github.com/apache/seatunnel/pull/13264) ✅ 支持 Hudi 独立 Kerberos 身份与安全资源回收 / Add per-client Kerberos authentication and safe resource cleanup for Hudi
 
 **[agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java)**
 
