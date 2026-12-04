@@ -41,6 +41,7 @@ Java framework for LLM applications. Improved argument metadata and tool-name re
 > [#6250](https://github.com/langchain4j/langchain4j/pull/6250) ✅ 支持 MCP 原生图片与文本资源 / Preserve native MCP images and embedded text resources
 > [#7132](https://github.com/langchain4j/langchain4j/pull/7132) ✅ 支持 A2A Agent Card 发现鉴权 / Authenticate A2A Agent Card discovery
 > [#7322](https://github.com/langchain4j/langchain4j/pull/7322) ✅ 保留 MCP 资源模板查询上下文 / Preserve MCP resource-template invocation context
+> [#7324](https://github.com/langchain4j/langchain4j/pull/7324) ✅ 保持 Tika 弃用版本标注兼容 / Preserve the published Tika deprecation version
 > [#7327](https://github.com/langchain4j/langchain4j/pull/7327) ✅ 隔离注册中心请求头，支持不可变配置 / Isolate registry request headers and support immutable maps
 > [#7329](https://github.com/langchain4j/langchain4j/pull/7329) ✅ 修复 MCP 注册中心搜索与分页参数编码 / Encode MCP registry search and pagination parameters
 
